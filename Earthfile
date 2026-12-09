@@ -1,6 +1,6 @@
 VERSION 0.8
 # renovate: datasource=docker depName=golang
-ARG go_version=1.27.5-alpine3.24@sha256:510c19259b6ee624d12dd92444af090e7921fb674dc400019de44ec731e2ef6f
+ARG go_version=1.27.5-alpine3.24@sha256:b06f2e2c1335c73a9a528db388690cf5190e2d93d1352bfe962ddd2cfc21b968
 FROM golang:$go_version
 WORKDIR /src
 
