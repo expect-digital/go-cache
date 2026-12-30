@@ -48,7 +48,7 @@ govulncheck:
 # zizmor audits GitHub Actions workflows
 zizmor:
   # renovate: datasource=docker depName=ghcr.io/zizmorcore/zizmor
-  ARG zizmor_version=1.33.1@sha256:ecd3ffe6158de1322e05a044ed43749bee12b1dccb7e1a7859bc6ac4b2a1c516
+  ARG zizmor_version=1.34.0@sha256:7f345fd799c6c70a228d2e32e36cd5cf679fd622bc4431bc9cd8a8c02cda27c3
   FROM ghcr.io/zizmorcore/zizmor:$zizmor_version
   WORKDIR /src
   COPY --dir .github .
